@@ -1,0 +1,75 @@
+{
+  "categories": {
+    "big_tech_engineering": {
+      "label": "Big Tech Engineering",
+      "feeds": [
+        {
+          "name": "Netflix Tech Blog",
+          "url": "https://netflixtechblog.com/feed"
+        },
+        {
+          "name": "Uber Engineering (Google News)",
+          "url": "https://news.google.com/rss/search?q=site:uber.com/blog+engineering+when:4d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/rss/"
+        },
+        {
+          "name": "Stripe Blog",
+          "url": "https://stripe.com/blog/feed.rss"
+        },
+        {
+          "name": "Airbnb Engineering",
+          "url": "https://medium.com/feed/airbnb-engineering"
+        },
+        {
+          "name": "Dropbox Tech",
+          "url": "https://dropbox.tech/feed"
+        }
+      ]
+    },
+    "ai_research_labs": {
+      "label": "AI Research & Labs",
+      "feeds": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/rss.xml"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/feed.xml"
+        },
+        {
+          "name": "NVIDIA Developer Blog",
+          "url": "https://developer.nvidia.com/blog/feed"
+        }
+      ]
+    },
+    "community_signal": {
+      "label": "Community & Social Signal",
+      "feeds": [
+        {
+          "name": "Hacker News (150+ pts)",
+          "url": "https://hnrss.org/frontpage?points=150"
+        },
+        {
+          "name": "Reddit r/MachineLearning (Google News)",
+          "url": "https://news.google.com/rss/search?q=site:reddit.com/r/MachineLearning+when:4d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Reddit r/experienceddevs (Google News)",
+          "url": "https://news.google.com/rss/search?q=site:reddit.com/r/experienceddevs+when:4d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Major AI Announcements (Google News)",
+          "url": "https://news.google.com/rss/search?q=(%22AI+model%22+OR+%22open+weights%22+OR+%22LLM%22+OR+%22AI+research%22)+when:4d&hl=en-US&gl=US&ceid=US:en"
+        }
+      ]
+    }
+  }
+}
